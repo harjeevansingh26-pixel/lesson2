@@ -1,4 +1,2 @@
-print("welcome python")
-print(1+120)
-print("helo",5)
-print("welcome",end="*")
+name = input("please put enter your name")
+print("hello",name)
